@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Vicenzo Hoffmann - Portfolio</title>
+    <meta name="description" content="Estudante dedicado do Sesi/Senai, sempre em busca de novos conhecimentos para expandir meu intelecto e aprimorar minhas habilidades">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d: rgb(255, 255, 255);
+            --token-28040480-a2b0-4d82-844d-d467b4862dc6: rgb(247, 247, 247);
+            --token-90cb5700-1c31-42d2-b7bc-942877db4ed6: rgb(235, 235, 235);
+            --token-b74682b3-da39-410e-a023-e23ccc097995: rgb(112, 112, 112);
+            --token-b1eefebc-d327-4699-84e0-250e4ee00e06: rgb(20, 20, 20);
+            --token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed: rgb(10, 10, 10);
+            --token-bb63f7cf-82fe-431a-9c7e-0808e312be5b: rgb(227, 193, 0);
+            --token-14676cd8-7b26-48b9-ac57-37e7f25bc8a2: rgb(137, 89, 10);
+            --token-b509d408-ecb-4fea-94fe-e3657ac0cf18: rgb(127, 152, 250);
+            --token-c59cf6b8-d439-4c3a-986e-9a3a1d5c71fd: rgb(46, 53, 165);
+            --token-100066d2-73c0-4363-84a6-72775def3a40: rgb(99, 197, 143);
+            --token-412911c8-446e-415f-949b-44568ec4aa1c: rgb(35, 88, 59);
+            --token-5a2e47a6-02a0-466e-809d-963a06e9a292: rgb(153, 153, 153);
+            --token-e5390064-43cc-4a12-96b8-13375bb216f4: rgba(255, 255, 255, .8);
+            --token-c8cbabd4-3f8e-4686-8c83-ed8c3496cbd4: rgb(31, 31, 31);
+            --token-bc5c976e-57ca-4550-8514-6e37ec55c280: rgb(204, 0, 41);
+            --token-48c2bca6-4313-4161-91fa-0ab04e34896c: rgb(145, 0, 109);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            background-color: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--token-90cb5700-1c31-42d2-b7bc-942877db4ed6);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 200px;
+            background: var(--token-28040480-a2b0-4d82-844d-d467b4862dc6);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-text {
+            text-align: left;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b);
+            border-radius: 100px;
+            padding: 4px 16px 4px 4px;
+            margin-bottom: 32px;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .hero-badge .icon {
+            width: 24px;
+            height: 24px;
+            background: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: var(--token-b74682b3-da39-410e-a023-e23ccc097995);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            color: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+        }
+
+        .btn-primary:hover {
+            background: var(--token-b1eefebc-d327-4699-84e0-250e4ee00e06);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            border: 2px solid var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .btn-secondary:hover {
+            background: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            color: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Projects Section */
+        .projects {
+            padding: 120px 0;
+            background: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+        }
+
+        .projects-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .projects-badges {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .projects-badge-left, .projects-badge-right {
+            background: var(--token-28040480-a2b0-4d82-844d-d467b4862dc6);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--token-b74682b3-da39-410e-a023-e23ccc097995);
+        }
+
+        .projects-title {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .project-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            margin-bottom: 120px;
+        }
+
+        /* Primeiro item: card à esquerda, imagem à direita */
+        .project-item:nth-child(1) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        /* Segundo item: imagem à esquerda, card à direita */
+        .project-item:nth-child(2) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .project-item:nth-child(2) .project-card {
+            order: 2;
+        }
+
+        .project-item:nth-child(2) .project-image {
+            order: 1;
+        }
+
+        /* Terceiro item: card à esquerda, imagem à direita */
+        .project-item:nth-child(3) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        /* Quarto item: imagem à esquerda, card à direita */
+        .project-item:nth-child(4) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .project-item:nth-child(4) .project-card {
+            order: 2;
+        }
+
+        .project-item:nth-child(4) .project-image {
+            order: 1;
+        }
+
+        /* Quinto item: card à esquerda, imagem à direita */
+        .project-item:nth-child(5) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .project-card {
+            padding: 40px;
+            background: var(--token-28040480-a2b0-4d82-844d-d467b4862dc6);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .project-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin-bottom: 24px;
+            background-color: #4ade80;
+        }
+
+        .project-icon.matematica {
+            background-color: #3b82f6;
+        }
+
+        .project-icon.linguagens {
+            background-color: #8b5cf6;
+        }
+
+        .project-icon.humanas {
+            background-color: #f59e0b;
+        }
+
+        .project-icon.natureza {
+            background-color: #10b981;
+        }
+
+
+
+        .project-icon.tecnico {
+            background-color: #6b7280;
+        }
+
+        .project-card h3 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .project-card p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 32px;
+            color: var(--token-b74682b3-da39-410e-a023-e23ccc097995);
+        }
+
+        .project-meta {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .meta-item {
+            background: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+            padding: 16px;
+            border-radius: 12px;
+        }
+
+        .meta-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--token-b74682b3-da39-410e-a023-e23ccc097995);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .meta-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .project-card a {
+            display: inline-block;
+            padding: 12px 24px;
+            background: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+            color: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .project-card a:hover {
+            background: var(--token-b1eefebc-d327-4699-84e0-250e4ee00e06);
+            transform: translateY(-2px);
+        }
+
+        .project-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .project-image img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        /* About Section */
+        .about {
+            padding: 120px 0;
+            background: var(--token-28040480-a2b0-4d82-844d-d467b4862dc6);
+        }
+
+        .about-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .about p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: var(--token-b74682b3-da39-410e-a023-e23ccc097995);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 120px 0;
+            background: var(--token-e45b83a2-49a5-48f2-a872-1a6fd76aa96d);
+        }
+
+        .contact-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed);
+        }
+
+        .contact p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: var(--token-b74682b3-da39-410e-a023-e23ccc097995);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 48px;
+            }
+
+            .projects-title, .about h2, .contact h2 {
+                font-size: 36px;
+            }
+
+            .project-item {
+                gap: 60px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .project-item {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                margin-bottom: 80px;
+            }
+
+            .project-item:nth-child(2) .project-card,
+            .project-item:nth-child(2) .project-image,
+            .project-item:nth-child(4) .project-card,
+            .project-item:nth-child(4) .project-image {
+                order: unset;
+            }
+
+            .projects-title, .about h2, .contact h2 {
+                font-size: 28px;
+            }
+
+            .project-meta {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .projects-title, .about h2, .contact h2 {
+                font-size: 24px;
+            }
+
+            .btn {
+                padding: 12px 24px;
+                font-size: 14px;
+            }
+        }
+
+        /* === ANIMAÇÕES E MELHORIAS DE UX/UI === */
+        
+        /* Animações de entrada */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Aplicar animações aos elementos */
+        .hero-text {
+            animation: fadeInLeft 1s ease-out;
+        }
+
+        .hero-image {
+            animation: fadeInRight 1s ease-out 0.2s both;
+        }
+
+        .hero-image img {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .projects-header {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .project-item {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .project-item:nth-child(1) { animation-delay: 0.1s; }
+        .project-item:nth-child(2) { animation-delay: 0.2s; }
+        .project-item:nth-child(3) { animation-delay: 0.3s; }
+        .project-item:nth-child(4) { animation-delay: 0.4s; }
+        .project-item:nth-child(5) { animation-delay: 0.5s; }
+
+        .about-content {
+            animation: scaleIn 1s ease-out;
+        }
+
+        .contact-content {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* Melhorias de hover e interação */
+        .nav-menu a {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .hero-badge {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .hero-badge:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(227, 193, 0, 0.3);
+        }
+
+        .hero-badge .icon {
+            transition: all 0.3s ease;
+        }
+
+        .hero-badge:hover .icon {
+            transform: rotate(360deg);
+        }
+
+        .btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(10, 10, 10, 0.2);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(10, 10, 10, 0.1);
+        }
+
+        /* Melhorias nos cards de projetos */
+        .project-card {
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card:hover::before {
+            opacity: 1;
+        }
+
+        .project-icon {
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover .project-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .project-meta {
+            transition: all 0.3s ease;
+        }
+
+        .meta-item {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .meta-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-card a {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .project-card a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(10, 10, 10, 0.2);
+        }
+
+        /* Melhorias nas imagens */
+        .project-image img {
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .project-image img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Scroll suave e indicador de progresso */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Indicador de scroll */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b), var(--token-b509d408-ecb-4fea-94fe-e3657ac0cf18));
+            z-index: 9999;
+            transition: width 0.1s ease;
+        }
+
+        /* Melhorias de acessibilidade */
+        .btn:focus,
+        .nav-menu a:focus,
+        .project-card a:focus {
+            outline: 2px solid var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b);
+            outline-offset: 2px;
+        }
+
+        /* Loading states */
+        .loading {
+            opacity: 0.7;
+            pointer-events: none;
+        }
+
+        /* Parallax sutil */
+        .hero {
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        /* Melhorias de tipografia */
+        .hero h1 {
+            background: linear-gradient(135deg, var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed) 0%, var(--token-b74682b3-da39-410e-a023-e23ccc097995) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Efeitos de glassmorphism */
+        .nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        /* Melhorias de responsividade para animações */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Estados de loading e transições */
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .slide-in-left {
+            opacity: 0;
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            animation: fadeInRight 0.8s ease-out forwards;
+        }
+
+        /* Efeitos de cursor personalizado */
+        .cursor-pointer {
+            cursor: pointer;
+        }
+
+        /* Melhorias de performance */
+        .project-card,
+        .btn,
+        .nav-menu a {
+            will-change: transform;
+        }
+
+        /* Estados ativos para navegação */
+        .nav-menu a.active {
+            color: var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b);
+            font-weight: 600;
+        }
+
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+
+        /* Efeitos de loading */
+        .loaded .hero-text,
+        .loaded .hero-image,
+        .loaded .projects-header {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Efeitos de reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Melhorias de acessibilidade para navegação por teclado */
+        .keyboard-navigation .btn:focus,
+        .keyboard-navigation .nav-menu a:focus {
+            outline: 3px solid var(--token-bb63f7cf-82fe-431a-9c7e-0808e312be5b);
+            outline-offset: 3px;
+        }
+
+        /* Efeitos de glassmorphism melhorados */
+        .nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(235, 235, 235, 0.3);
+        }
+
+        /* Gradientes sutis para elementos */
+        .project-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-card:hover::after {
+            opacity: 1;
+        }
+
+        /* Melhorias de tipografia com gradientes */
+        .projects-title {
+            background: linear-gradient(135deg, var(--token-8bcc23a6-51d9-43cc-bb3b-3d2d7f477bed) 0%, var(--token-b74682b3-da39-410e-a023-e23ccc097995) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Efeitos de cursor personalizado */
+        .interactive {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .interactive:hover {
+            transform: scale(1.02);
+        }
+
+        /* Animações de entrada sequenciais */
+        .stagger-animation > * {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .stagger-animation > *:nth-child(1) { animation-delay: 0.1s; }
+        .stagger-animation > *:nth-child(2) { animation-delay: 0.2s; }
+        .stagger-animation > *:nth-child(3) { animation-delay: 0.3s; }
+        .stagger-animation > *:nth-child(4) { animation-delay: 0.4s; }
+        .stagger-animation > *:nth-child(5) { animation-delay: 0.5s; }
+
+        /* Efeitos de hover para meta items */
+        .meta-item {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .meta-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 128, 128, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .meta-item:hover::before {
+            left: 100%;
+        }
+
+        /* Melhorias de responsividade para animações */
+        @media (max-width: 768px) {
+            .project-card:hover {
+                transform: translateY(-4px);
+            }
+            
+            .hero-image img {
+                animation: none;
+            }
+            
+            .parallax {
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">Vicenzo Hoffmann</a>
+            <ul class="nav-menu">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#projects">Áreas</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <div class="icon">✨</div>
+                        <span>Estudante dedicado do Sesi/Senai</span>
+                    </div>
+                    <h1>Bem-vindo ao Meu Portfólio Acadêmico e Criativo</h1>
+                    <p>Explore minha jornada de aprendizado, projetos desenvolvidos e habilidades adquiridas durante meu percurso no Sesi/Senai. Veja como superei desafios e evoluí constantemente.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Explorar Áreas</a>
+                        <a href="#about" class="btn btn-secondary">Sobre Mim</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="MINHAFT.png"Vicenzo Hoffmann">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="projects-header">
+                <div class="projects-badges">
+                    <span class="projects-badge-left">Áreas</span>
+                    <span class="projects-badge-right">Todas as Áreas</span>
+                </div>
+                <h2 class="projects-title">Disciplinas e Áreas de Conhecimento</h2>
+            </div>
+
+            <div class="project-item">
+                <div class="project-card">
+                    <div class="project-icon matematica">📐</div>
+                    <h3>Matemática</h3>
+                    <p>Projetos e atividades que demonstram raciocínio lógico, resolução de problemas e aplicação de conceitos matemáticos.</p>
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Especialidade</span>
+                            <span class="meta-value">Análise Numérica</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Nível</span>
+                            <span class="meta-value">Avançado</span>
+                        </div>
+                    </div>
+                    <a href="https://sites.google.com/estudante.sesisenai.org.br/portifolioterceiroano/matematica" target="_blank">Ver Detalhes</a>
+                </div>
+                <div class="project-image">
+                    <img src="matematica.png" alt="Matemática">
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-card">
+                    <div class="project-icon linguagens">📚</div>
+                    <h3>Linguagens</h3>
+                    <p>Trabalhos relacionados à comunicação, interpretação, produção textual e expressão em diferentes linguagens.</p>
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Especialidade</span>
+                            <span class="meta-value">Comunicação</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Nível</span>
+                            <span class="meta-value">Intermediário</span>
+                        </div>
+                    </div>
+                    <a href="https://sites.google.com/estudante.sesisenai.org.br/portifolioterceiroano/linguagens" target="_blank">Ver Detalhes</a>
+                </div>
+                <div class="project-image">
+                    <img src="linguagens.png" alt="Linguagens">
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-card">
+                    <div class="project-icon humanas">🧠</div>
+                    <h3>Ciências Humanas</h3>
+                    <p>Análises sobre sociedade, história, geografia e cultura, desenvolvendo pensamento crítico e compreensão do mundo.</p>
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Especialidade</span>
+                            <span class="meta-value">Pensamento Crítico</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Nível</span>
+                            <span class="meta-value">Intermediário</span>
+                        </div>
+                    </div>
+                    <a href="https://sites.google.com/estudante.sesisenai.org.br/portifolioterceiroano/humanas" target="_blank">Ver Detalhes</a>
+                </div>
+                <div class="project-image">
+                    <img src="Ciências Humanas.png" alt="Ciências Humanas">
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-card">
+                    <div class="project-icon natureza">🔬</div>
+                    <h3>Ciências da Natureza</h3>
+                    <p>Exploração de conceitos de física, química e biologia através de experimentos, pesquisas e projetos aplicados.</p>
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Especialidade</span>
+                            <span class="meta-value">Experimentos</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Nível</span>
+                            <span class="meta-value">Básico</span>
+                        </div>
+                    </div>
+                    <a href="https://sites.google.com/estudante.sesisenai.org.br/portifolioterceiroano/natureza" target="_blank">Ver Detalhes</a>
+                </div>
+                <div class="project-image">
+                    <img src="Ciências da Natureza.png" alt="Ciências da Natureza">
+                </div>
+            </div>
+
+
+
+            <div class="project-item">
+                <div class="project-card">
+                    <div class="project-icon tecnico">⚙️</div>
+                    <h3>Área Técnica</h3>
+                    <p>Projetos e competências desenvolvidas na área técnica específica do curso, demonstrando habilidades práticas e conhecimento especializado.</p>
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Especialidade</span>
+                            <span class="meta-value">Habilidades Práticas</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Nível</span>
+                            <span class="meta-value">Avançado</span>
+                        </div>
+                    </div>
+                    <a href="https://sites.google.com/estudante.sesisenai.org.br/portifolioterceiroano/areatecnica" target="_blank">Ver Detalhes</a>
+                </div>
+                <div class="project-image">
+                    <img src="Área Técnica.png" alt="Área Técnica">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Sobre Mim</h2>
+                <p>Sou Vicenzo Hoffmann, um estudante dedicado do Sesi/Senai, sempre em busca de novos conhecimentos para expandir meu intelecto e aprimorar minhas habilidades. Sou apaixonado por aprender e aplicar o que aprendo em projetos práticos.</p>
+                <p>Minhas principais habilidades incluem Design, Empreendedorismo, Edição de Vídeo e diversos interesses adicionais que me tornam um profissional versátil e criativo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Vamos Conversar</h2>
+                <p>Interessado em conhecer mais sobre meu trabalho ou tem alguma proposta? Entre em contato comigo para discutirmos possibilidades de colaboração.</p>
+                <a href="mailto:vicenzo@example.com" class="btn btn-primary">Enviar Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Indicador de Progresso de Scroll -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <script>
+        // === FUNCIONALIDADES AVANÇADAS DE UX/UI ===
+        
+        // Indicador de progresso de scroll
+        const scrollProgress = document.getElementById('scrollProgress');
+        
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.body.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            scrollProgress.style.width = scrollPercent + '%';
+        });
+
+        // Smooth scrolling para navegação
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animações de entrada baseadas em scroll (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animação
+        document.querySelectorAll('.project-item, .about-content, .contact-content').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease-out';
+            observer.observe(el);
+        });
+
+        // Efeitos de hover avançados
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Efeitos de parallax sutil
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.hero-image img');
+            
+            parallaxElements.forEach(element => {
+                const speed = 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Navegação ativa baseada em scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-menu a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Efeitos de loading e transições
+        window.addEventListener('load', () => {
+            document.body.classList.add('loaded');
+            
+            // Animar elementos sequencialmente
+            const animatedElements = document.querySelectorAll('.hero-text, .hero-image, .projects-header');
+            animatedElements.forEach((el, index) => {
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+
+        // Melhorias de acessibilidade
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Tab') {
+                document.body.classList.add('keyboard-navigation');
+            }
+        });
+
+        document.addEventListener('mousedown', () => {
+            document.body.classList.remove('keyboard-navigation');
+        });
+
+        // Efeitos de cursor personalizado para elementos interativos
+        const interactiveElements = document.querySelectorAll('.btn, .project-card, .nav-menu a');
+        
+        interactiveElements.forEach(element => {
+            element.addEventListener('mouseenter', () => {
+                element.style.cursor = 'pointer';
+            });
+        });
+
+        // Performance: Lazy loading para imagens
+        const images = document.querySelectorAll('img');
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.src = img.dataset.src || img.src;
+                    img.classList.remove('lazy');
+                    imageObserver.unobserve(img);
+                }
+            });
+        });
+
+        images.forEach(img => {
+            if (img.dataset.src) {
+                imageObserver.observe(img);
+            }
+        });
+
+        // Smooth reveal para elementos
+        function revealOnScroll() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Executar na primeira vez
+
+        // Efeitos de hover para botões
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-3px)';
+            });
+            
+            btn.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Console log para debug
+        console.log('🎨 Portfolio Vicenzo Hoffmann carregado com animações avançadas!');
+        console.log('✨ UX/UI otimizado com base no site de referência naka.framer.website');
+    </script>
+</body>
+</html>
